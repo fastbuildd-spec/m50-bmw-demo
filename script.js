@@ -2,6 +2,7 @@
 (function () {
   "use strict";
 
+  document.documentElement.classList.add("js");
   var WA_NUMBER = "79219420656";
 
   /* --- Аккордеон услуг --- */
@@ -29,9 +30,25 @@
     link.href = "https://wa.me/" + WA_NUMBER + "?text=" + encodeURIComponent(text);
   });
 
+  /* --- Появление блоков при скролле --- */
+  var revealEls = document.querySelectorAll(".reveal");
+  if ("IntersectionObserver" in window && revealEls.length) {
+    var revealIO = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) {
+        if (e.isIntersecting) {
+          e.target.classList.add("in");
+          revealIO.unobserve(e.target);
+        }
+      });
+    }, { threshold: 0.12, rootMargin: "0px 0px -8% 0px" });
+    revealEls.forEach(function (el) { revealIO.observe(el); });
+  } else {
+    revealEls.forEach(function (el) { el.classList.add("in"); });
+  }
+
   /* --- Подсветка активного пункта меню при скролле --- */
   var links = document.querySelectorAll(".nav a");
-  var sections = ["services", "prices", "process", "reviews", "contacts"]
+  var sections = ["services", "process", "reviews", "contacts"]
     .map(function (id) { return document.getElementById(id); })
     .filter(Boolean);
   if ("IntersectionObserver" in window && sections.length) {
