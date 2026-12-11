@@ -112,6 +112,7 @@ h1,h2,h3{font-family:var(--display);font-weight:700;color:var(--ink)}
 .fact .idx{font-family:var(--mono);font-size:11px;color:#7DB3E8;letter-spacing:.14em;display:block;margin-bottom:12px}
 .fact .v{font-family:var(--display);font-size:clamp(22px,2.4vw,34px);font-weight:700;line-height:1.08;display:block;white-space:nowrap}
 .fact .v span{color:var(--m2)}
+.fact-hours .v{font-size:clamp(20px,2.1vw,30px)}
 .fact .l{display:block;margin-top:10px;font-size:14.5px;color:#B9BDC4;max-width:240px;line-height:1.5}
 
 /* ---------- Услуги ---------- */
@@ -297,6 +298,8 @@ form .consent{font-size:13.5px;color:#AEB3BA;margin-top:16px;line-height:1.55}
   .svc-head .t{font-size:17px}
   .facts-in{grid-template-columns:1fr 1fr}
   .fact{padding:24px 18px}
+  .fact .v{font-size:21px}
+  .fact-hours .v{font-size:19px}
   .hero-photo,.wide-photo,.map-frame,.work-gallery figure{box-shadow:5px 5px 0 rgba(20,22,26,.9)}
   .map-frame,.map-frame iframe{min-height:340px}
 }
