@@ -328,8 +328,8 @@ form .consent{font-size:13.5px;color:#C3C8CF;margin-top:16px;line-height:1.55}
   .header.nav-open{border-bottom:1px solid var(--line)}
 }
 @media (max-width:760px){
-  body{padding-top:73px}
-  .mobile-nav{max-height:calc(100dvh - 73px)}
+  body{padding-top:117px}
+  section[id]{scroll-margin-top:124px}
   body{font-size:16.5px;background-size:48px 48px}
   .wrap{padding:0 18px}
   .mobile-cta{display:flex}
@@ -338,8 +338,33 @@ form .consent{font-size:13.5px;color:#C3C8CF;margin-top:16px;line-height:1.55}
   .header-in{gap:18px}
   .header .header-in{height:68px}
   .header .btn{min-height:44px;padding:10px 18px;font-size:15px}
-  .header .burger{margin-left:0}
-  .mobile-nav a.mnav-link{font-size:17px;padding:14px 2px}
+  .header .burger{margin-left:auto}
+  .mobile-nav{
+    display:block;position:absolute;top:100%;left:0;right:0;
+    overflow-x:auto;overflow-y:hidden;-webkit-overflow-scrolling:touch;
+    scrollbar-width:none;background:var(--ink);color:#fff;
+    border-bottom:none;box-shadow:none;
+  }
+  .mobile-nav::-webkit-scrollbar{display:none}
+  .mobile-nav .wrap{
+    display:flex;gap:4px;width:max-content;max-width:none;
+    padding:0 18px;white-space:nowrap;
+  }
+  .mobile-nav a.mnav-link{
+    display:inline-flex;align-items:center;gap:6px;
+    font-family:var(--text);font-size:16px;font-weight:600;letter-spacing:normal;
+    color:#fff;text-decoration:none;padding:12px 10px;border-top:none;white-space:nowrap;
+  }
+  .mobile-nav a.mnav-link::after{content:none}
+  .mobile-nav a.mnav-link.active{color:#7DB3E8}
+  .mobile-nav a.mnav-link:focus-visible{outline-color:#7DB3E8}
+  .mobile-nav-foot{display:contents}
+  .mobile-nav-foot .btn{
+    display:inline-flex;min-height:0;padding:12px 16px;font-size:16px;
+    background:transparent;box-shadow:none;color:#7DB3E8;border:none;
+  }
+  .mobile-nav-foot .btn:hover{background:transparent;color:#fff}
+  .mobile-nav-phone{display:inline-flex;align-items:center;color:#fff;padding:12px 10px;font-size:16px}
   .hero{padding:40px 0 0}
   .hero-grid{grid-template-columns:1fr;gap:36px}
   .hero-facts .margin-note{grid-template-columns:1fr 1fr 1fr;gap:12px}
