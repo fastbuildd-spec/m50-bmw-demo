@@ -71,7 +71,7 @@ h1,h2,h3{font-family:var(--display);font-weight:700;color:var(--ink)}
 .header-phone{font-family:var(--mono);font-size:15px;font-weight:600;color:var(--ink);text-decoration:none;white-space:nowrap}
 .header-phone:hover{color:var(--blue-dark)}
 .burger{
-  display:none;flex-direction:column;align-items:center;justify-content:center;gap:6px;
+  display:none!important;flex-direction:column;align-items:center;justify-content:center;gap:6px;
   width:48px;height:48px;margin-left:auto;padding:0;flex:none;
   background:var(--paper);border:1.5px solid var(--ink);border-radius:var(--radius);cursor:pointer;
 }
@@ -311,7 +311,7 @@ form .consent{font-size:13.5px;color:#C3C8CF;margin-top:16px;line-height:1.55}
   .reviews-grid{grid-template-columns:1fr}
   .footer-in{grid-template-columns:1fr 1fr}
   .nav{display:none}
-  .burger{display:flex}
+  .burger{display:flex!important}
   .mobile-nav{display:none}
   .header.nav-open .mobile-nav{display:block}
   .header{border-bottom:none}
