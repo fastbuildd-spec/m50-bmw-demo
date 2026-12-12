@@ -74,7 +74,7 @@ h1,h2,h3{font-family:var(--display);font-weight:700;color:var(--ink)}
 .mobile-nav{display:none}
 .mobile-nav .wrap{padding-top:8px;padding-bottom:22px}
 .mobile-nav a.mnav-link{
-  display:flex;align-items:center;justify-content:space-between;
+  display:flex;align-items:center;
   font-family:var(--display);font-size:18px;font-weight:700;color:var(--ink);
   text-decoration:none;padding:15px 2px;border-top:1px solid var(--line);
 }
@@ -305,8 +305,7 @@ form .consent{font-size:13.5px;color:#C3C8CF;margin-top:16px;line-height:1.55}
   }
   .mobile-nav::-webkit-scrollbar{display:none}
   .mobile-nav .wrap{
-    display:flex;gap:4px;width:max-content;max-width:none;
-    padding:0 24px;white-space:nowrap;
+    width:100%;max-width:none;display:flex;gap:4px;padding:0 24px;white-space:nowrap;
   }
   .mobile-nav a.mnav-link{
     display:inline-flex;align-items:center;gap:6px;
