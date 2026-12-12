@@ -5,39 +5,6 @@
   document.documentElement.classList.add("js");
   var WA_NUMBER = "79219420656";
 
-  /* --- Мобильное меню --- */
-  var burger = document.querySelector(".burger");
-  var mobileNav = document.getElementById("mobileNav");
-  var header = document.querySelector(".header");
-  if (burger && mobileNav && header) {
-    function closeMenu() {
-      header.classList.remove("nav-open");
-      burger.classList.remove("open");
-      burger.setAttribute("aria-expanded", "false");
-    }
-    burger.addEventListener("click", function () {
-      var open = header.classList.toggle("nav-open");
-      burger.classList.toggle("open", open);
-      burger.setAttribute("aria-expanded", String(open));
-    });
-    mobileNav.querySelectorAll("a").forEach(function (a) {
-      a.addEventListener("click", closeMenu);
-    });
-    document.addEventListener("keydown", function (e) {
-      if (e.key === "Escape" && header.classList.contains("nav-open")) {
-        closeMenu();
-        burger.focus();
-      }
-    });
-    document.addEventListener("click", function (e) {
-      if (header.classList.contains("nav-open") && !header.contains(e.target)) {
-        closeMenu();
-      }
-    });
-    var mq = window.matchMedia("(min-width: 1025px)");
-    mq.addEventListener("change", function (e) { if (e.matches) closeMenu(); });
-  }
-
   /* --- Аккордеон услуг --- */
   document.querySelectorAll(".svc-head").forEach(function (head) {
     head.addEventListener("click", function () {
