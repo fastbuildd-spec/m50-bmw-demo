@@ -305,7 +305,7 @@ form .consent{font-size:13.5px;color:#C3C8CF;margin-top:16px;line-height:1.55}
   }
   .mobile-nav::-webkit-scrollbar{display:none}
   .mobile-nav .wrap{
-    width:100%;max-width:none;display:flex;gap:4px;padding:0 24px;white-space:nowrap;
+    width:100%;max-width:100%;min-width:0;display:flex;gap:4px;padding:0 24px;white-space:nowrap;flex-shrink:1;
   }
   .mobile-nav a.mnav-link{
     display:inline-flex;align-items:center;gap:6px;
