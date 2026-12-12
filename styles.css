@@ -321,7 +321,7 @@ form .consent{font-size:13.5px;color:#C3C8CF;margin-top:16px;line-height:1.55}
     background:transparent;box-shadow:none;color:#7DB3E8;border:none;
   }
   .mobile-nav-foot .btn:hover{background:transparent;color:#fff}
-  .mobile-nav-phone{display:inline-flex;align-items:center;color:#fff;padding:12px 10px;font-size:16px}
+  .mobile-nav-phone{display:none;align-items:center;color:#fff;padding:12px 10px;font-size:16px}
   .with-margin{grid-template-columns:1fr;gap:26px}
   .margin-note{position:static;display:flex;gap:28px;flex-wrap:wrap;align-items:baseline}
   .margin-note b{width:100%}
@@ -348,6 +348,7 @@ form .consent{font-size:13.5px;color:#C3C8CF;margin-top:16px;line-height:1.55}
   .header .header-in{height:68px}
   .header .btn{min-height:44px;padding:10px 18px;font-size:15px;margin-left:auto}
   .mobile-nav .wrap{padding:0 18px}
+  .mobile-nav-phone{display:inline-flex}
   .hero{padding:40px 0 0}
   .hero-grid{grid-template-columns:1fr;gap:36px}
   .hero-facts .margin-note{grid-template-columns:1fr 1fr 1fr;gap:12px}
